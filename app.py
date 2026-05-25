@@ -63,6 +63,7 @@ class Dispatcher:
 
 
 if __name__ == "__main__":
+    # Este es un comment de prueba
     # start loop, maybe I can change this for a real event loop
     try:
         handlers_with_config = [
